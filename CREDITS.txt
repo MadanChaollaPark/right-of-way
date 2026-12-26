@@ -1,0 +1,1126 @@
+RIGHT OF WAY
+New York, 1929–1969
+A game made with Codex and Three.js.
+
+
+Book and reporting
+──────────────────
+This independent game was inspired by Robert A. Caro’s 1974 biography of Robert Moses, The Power Broker. The text, rules, music and illustrated alternatives were created for the game. The author and publisher have no involvement in this project.
+
+Robert A. Caro · The Power Broker (1974)
+https://www.penguinrandomhouse.com/books/24312/the-power-broker-pulitzer-prize-winner-by-robert-a-caro/
+
+Robert A. Caro · How Robert Moses Lost His Empire
+https://www.newyorker.com/magazine/1974/08/19/the-power-broker-iv-point-of-no-return
+
+The campaign covers twelve decisions between 1929 and 1969. The city archive reaches outside those years. The year identifies a milestone, and some later views show work completed over several years. These are selective reconstructions with simplified topography, building forms and distances. Some alternatives were invented for play. The score is fictional.
+
+
+Art, sound, data and code
+─────────────────────────
+The buildings, monuments, vehicles and public spaces are modeled in code. The cover is a composite skyline. Sound and music are synthesized with Web Audio.
+
+Adapted asset · Statue of Liberty 3D Scan by gomeasure3d, via Sketchfab and Objaverse. The statue was isolated from its base, reduced in detail, rescaled, recolored and placed on a new pedestal.
+https://doi.org/10.5281/zenodo.10307962
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Poly Haven · Qwantani Sunset (Pure Sky) · CC0
+https://polyhaven.com/a/qwantani_sunset_puresky
+
+Poly Haven · Kloppenheim 06 (Pure Sky) · CC0
+https://polyhaven.com/a/kloppenheim_06_puresky
+
+NYC Department of City Planning · Borough boundaries · Simplified for the city map
+https://data.nyc.gov/d/gthc-hcne
+
+Natural Earth · Simplified contours for the Unisphere · Public domain
+https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/
+
+The sky images are resized, tone-mapped and converted to WebP. Three.js is distributed under the MIT license. Anton, Barlow Condensed, DM Sans, IBM Plex Mono and Instrument Serif are distributed under the SIL Open Font License. The full notices appear in NOTICE.txt and in the game’s credits.
+
+
+Archive and reuse
+─────────────────
+99 images, including 92 photographs. The date on each image belongs to the image, which may show a place before or after the project date.
+
+Each entry gives the original title, creator or collection, terms and source record on Wikimedia Commons. Images are resized where needed and converted to WebP. The interface may display a cropped preview. Images with a Creative Commons license retain the license identified for that image, including any share-alike terms. No endorsement is implied.
+
+Robert Moses
+
+Photograph · 1978 · Robert Moses in his office on Randall’s Island, New York.
+Robert Moses, in office, Randall Island, N.Y., 1978 - gtfy.02744.jpg
+Bernard Gotfryd, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Robert_Moses,_in_office,_Randall_Island,_N.Y.,_1978_-_gtfy.02744.jpg
+Game file · photos/wmoses13.webp
+
+
+01 · Jones Beach · 1929
+───────────────────────
+New York State · Jones Beach landscape report
+https://www.parks.ny.gov/documents/inside-our-agency/JonesBeachHistoricStructuresandCulturalLandscapeReport.pdf
+
+New York State Archives · Robert Moses collection
+https://www.archives.nysed.gov/sites/archives/files/finding_aid_robert_moses_collection.pdf
+
+Photograph · 2021 · The Jones Beach water tower above the central mall.
+Jones Beach Water Tower 2021b.jpg
+Antony-22
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Jones_Beach_Water_Tower_2021b.jpg
+Game file · photos/wjones8.webp
+
+Photograph · 2007 · The tower marks the end of the Wantagh Parkway approach.
+Jones Beach WantaghPkwy Approach.jpg
+R.Sullivan (sullynyflhi)
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Jones_Beach_WantaghPkwy_Approach.jpg
+Game file · photos/wjones1.webp
+
+
+02 · Triborough Bridge · 1936
+─────────────────────────────
+NYC · Historic resources of East 125th Street
+https://www.nyc.gov/html/oec/downloads/pdf/dme_projects/07DME025M/DEIS/07DME025M_%20DEIS_07_Historic_Resources.pdf
+
+Robert A. Caro · How Robert Moses Lost His Empire
+https://www.newyorker.com/magazine/1974/08/19/the-power-broker-iv-point-of-no-return
+
+Photograph · 1991 · The Triborough interchange on Randall’s Island, photographed for the Historic American Engineering Record.
+TRIBOROUGH BRIDGE EXCHANGE PLAZA ON RANDALL'S ISLAND. - Triborough Bridge, Passing through Queens, Manhattan and the Bronx, Queens (subdivision), Queens County, NY HAER NY,41-QUE,2-21 (cropped).tif
+Jet Lowe, Historic American Engineering Record
+Public domain
+https://commons.wikimedia.org/wiki/File:TRIBOROUGH_BRIDGE_EXCHANGE_PLAZA_ON_RANDALL%27S_ISLAND._-_Triborough_Bridge,_Passing_through_Queens,_Manhattan_and_the_Bronx,_Queens_(subdivision),_Queens_County,_NY_HAER_NY,41-QUE,2-21_(cropped).tif
+Game file · photos/wtrib12.webp
+
+Photograph · 2013 · The Queens suspension span over the East River. The bridge was renamed for Robert F. Kennedy in 2008.
+RFK Bridge at sunrise vc.jpg
+Metropolitan Transportation Authority of the State of New York
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:RFK_Bridge_at_sunrise_vc.jpg
+Game file · photos/wtrib6.webp
+
+
+03 · McCarren Pool · 1936
+─────────────────────────
+NYC Parks · McCarren Pool
+https://nycgovparks.org/parks/mccarren-park/highlights/19784
+
+NYC Parks · McCarren Park
+https://nycgovparks.org/parks/mccarren-park/highlights/200
+
+Photograph · 2005 · An empty McCarren Pool, years before swimmers returned in 2012.
+McCarren Park Pool.jpg
+Chad Nicholson from Brooklyn, USA
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:McCarren_Park_Pool.jpg
+Game file · photos/wpool0.webp
+
+Photograph · 2011 · Work under way on the pool building in Greenpoint.
+Mccarren Pk Pool bldg renovating jeh.jpg
+Jim.henderson
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Mccarren_Pk_Pool_bldg_renovating_jeh.jpg
+Game file · photos/wpool1.webp
+
+
+04 · Riverside Park · 1937
+──────────────────────────
+NYC Parks · Riverside Park
+https://nycgovparks.org/parks/M071
+
+NYC Parks · Cherry Walk
+https://nycgovparks.org/parks/riverside-park/highlights/9748
+
+Photograph · c. 1910 · A real-photo postcard looking north from 116th Street, before the West Side Improvement.
+RPPC Riverside Park north from 116th St, New York A.jpg
+Thaddeus Wilkerson
+Public domain
+https://commons.wikimedia.org/wiki/File:RPPC_Riverside_Park_north_from_116th_St,_New_York_A.jpg
+Game file · photos/wriverside18.webp
+
+Photograph · 2012 · The overlook and promenade over the railroad near West 116th Street.
+Riverside Park Overlook and Promenade over railroad at West 116th Street from Greenway, looking southeast. Note Cobra light on left, Riverside Park lampposts in front of arcades. - HAER NY-334-26.tif
+Renee Bieretz, Historic American Landscapes Survey
+Public domain
+https://commons.wikimedia.org/wiki/File:Riverside_Park_Overlook_and_Promenade_over_railroad_at_West_116th_Street_from_Greenway,_looking_southeast._Note_Cobra_light_on_left,_Riverside_Park_lampposts_in_front_of_arcades._-_HAER_NY-334-26.tif
+Game file · photos/wriverside9.webp
+
+Photograph · 2016 · The Soldiers’ and Sailors’ Monument at West 89th Street.
+Soldiers' and Sailers' Monument Manhattan full site at dusk.jpg
+Beyond My Ken
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Soldiers%27_and_Sailers%27_Monument_Manhattan_full_site_at_dusk.jpg
+Game file · photos/wriverside11.webp
+
+
+05 · The World of Tomorrow · 1939
+─────────────────────────────────
+NYC Parks · Flushing Meadows Corona Park
+https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/19695
+
+NYC Landmarks Preservation Commission · The Unisphere site
+https://s-media.nyc.gov/agencies/lpc/lp/1925.pdf
+
+Photograph · c. 1939 · Samuel H. Gottscho’s view of the Trylon and Perisphere at the New York World’s Fair.
+Trylon and Perisphere, New York World's Fair MET DP103125.jpg
+Samuel H. Gottscho, The Metropolitan Museum of Art
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Trylon_and_Perisphere,_New_York_World%27s_Fair_MET_DP103125.jpg
+Game file · photos/fair2.webp
+
+Photograph · c. 1939 · Fair fountains with the Trylon and Perisphere beyond.
+-Fountains, 1939 New York World's Fair, with Trylon and Perisphere in Background- MET DP103123.jpg
+Samuel H. Gottscho
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:-Fountains,_1939_New_York_World%27s_Fair,_with_Trylon_and_Perisphere_in_Background-_MET_DP103123.jpg
+Game file · photos/fair0.webp
+
+
+06 · The Battery · 1939
+───────────────────────
+NYC Municipal Archives · The Brooklyn Battery Bridge
+https://www.archives.nyc/blog/2019/9/26/the-brooklyn-battery-bridge
+
+National Park Service · Aquarium era
+https://www.nps.gov/cacl/learn/historyculture/aquarium-era.htm
+
+New York Preservation Archive Project · The bridge fight
+https://www.nypap.org/preservation-history/brooklyn-battery-bridge/
+
+Photograph · 1939 · Robert Moses with a model of his proposed Brooklyn–Battery Bridge.
+Robert Moses with Battery Bridge model (cropped).jpg
+C.M. Stieglitz, World Telegram staff photographer
+Public domain
+https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model_(cropped).jpg
+Game file · photos/wmoses14.webp
+
+Photograph · 1973 · The Manhattan entrance to the Brooklyn–Battery Tunnel, photographed for the federal DOCUMERICA project.
+MANHATTAN ENTRANCE TO THE BROOKLYN-BATTERY TUNNEL - NARA - 549920.jpg
+Wil Blanche
+Public domain
+https://commons.wikimedia.org/wiki/File:MANHATTAN_ENTRANCE_TO_THE_BROOKLYN-BATTERY_TUNNEL_-_NARA_-_549920.jpg
+Game file · photos/wbattery21.webp
+
+Photograph · c. 1960s · Castle Clinton in the rebuilt Battery. The circular fort survived the closure of the New York Aquarium.
+Castle Clinton aerial view.jpg
+National Park Service's staff. Cropped by Blackcat
+Public domain
+https://commons.wikimedia.org/wiki/File:Castle_Clinton_aerial_view.jpg
+Game file · photos/wbattery11.webp
+
+
+07 · East Tremont · 1952
+────────────────────────
+Robert A. Caro · The City-Shaper
+https://www.newyorker.com/magazine/1998/01/05/the-city-shaper
+
+Urban Omnibus · A century of Cross Bronx developments
+https://urbanomnibus.net/2025/10/a-century-of-cross-bronx-developments/
+
+Reimagine the Cross Bronx · Project history
+https://www.crossbronx.info/about
+
+Photograph · 2010 · A former bank building at Park and Tremont avenues in East Tremont.
+Tremont Av bank jeh.jpg
+Jim.henderson
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Tremont_Av_bank_jeh.jpg
+Game file · photos/wtremont3.webp
+
+Photograph · 2008 · The Cross Bronx Expressway looking east at Parkchester, farther along the corridor from East Tremont.
+CBX Parkchester 6 jeh.JPG
+Jim.henderson
+Public domain
+https://commons.wikimedia.org/wiki/File:CBX_Parkchester_6_jeh.JPG
+Game file · photos/wbronx0.webp
+
+
+08 · Washington Square · 1958
+─────────────────────────────
+NYC Parks · Shirley Hayes and Washington Square
+https://nycgovparks.org/sub_your_park/historical_signs/hs_historical_sign.php?id=9763
+
+NYC Parks · Washington Square Arch
+https://nycgovparks.org/parks/washington-square-park/monuments/1657
+
+Photograph · 2012 · The Washington Square Arch looking onto a pedestrian plaza.
+NYC - Washington Square Park - Arch.jpg
+Jean-Christophe BENOIST
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:NYC_-_Washington_Square_Park_-_Arch.jpg
+Game file · photos/warch6.webp
+
+Photograph · 1917 · A procession passes the Washington Arch while Fifth Avenue still crossed the square.
+Reception of Prince of Udine, New York City-Passing Washington Arch-1917 LCCN97517208.jpg
+George Grantham Bain Collection
+Public domain
+https://commons.wikimedia.org/wiki/File:Reception_of_Prince_of_Udine,_New_York_City-Passing_Washington_Arch-1917_LCCN97517208.jpg
+Game file · photos/wwashington8.webp
+
+Print · 19th century · An early print of Washington Square before the permanent marble arch.
+Washington Square (NYPL b13476046-EM11344).tiff
+New York Public Library, Prints Division
+Public domain
+https://commons.wikimedia.org/wiki/File:Washington_Square_(NYPL_b13476046-EM11344).tiff
+Game file · photos/warch9.webp
+
+
+09 · San Juan Hill · 1959
+─────────────────────────
+Lincoln Center · New York’s dance of displacement
+https://www.lincolncenter.org/feature/legacies-of-san-juan-hill/new-yorks-dance-of-displacement
+
+Lincoln Center · Broken promises in Lincoln Square
+https://lincolncenter.org/feature/legacies-of-san-juan-hill/displacement-and-survival-in-puerto-rican-new-york-broken-promises-in-lincoln-square
+
+Photograph · 1956 · Storefronts in Lincoln Square before redevelopment, from a report of the Committee on Slum Clearance.
+Commercial-area-in-Lincoln-Square-Source-Committee-on-Slum-Clearance-Lincoln-Square.png
+Unknown photographer, Committee on Slum Clearance
+Public domain
+https://commons.wikimedia.org/wiki/File:Commercial-area-in-Lincoln-Square-Source-Committee-on-Slum-Clearance-Lincoln-Square.png
+Game file · photos/wsanjuan2.webp
+
+Photograph · 2010 · Lincoln Center’s illuminated steps and Metropolitan Opera House.
+Lincoln Center Main.jpg
+Robert Mintzes
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Lincoln_Center_Main.jpg
+Game file · photos/wsanjuan1.webp
+
+
+10 · The Narrows · 1964
+───────────────────────
+Brooklyn Public Library · Verrazzano Bridge collection
+https://static.bklynlibrary.org/prod/public/documents/brooklyn-collection/connections/Verrazzano%20Bridge%20PP.pdf
+
+Museum of the City of New York · Verrazzano-Narrows Bridge
+https://mappingnyc.mcny.org/o/mcny/post/84612be8-f667-4d10-a332-9a929982a2af
+
+Photograph · 1962 · A fourth tier of steel goes up on the Staten Island tower.
+Verrazano-Narrows Bridge- The Beginning (15694094466).jpg
+Lenox Studios, via Metropolitan Transportation Authority
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Verrazano-Narrows_Bridge-_The_Beginning_(15694094466).jpg
+Game file · photos/wnarrows10.webp
+
+Photograph · 2019 · The roadway crossing the Narrows toward Brooklyn.
+VerrazanoBridge.jpg
+Wikimedia Commons contributor, see original file
+Public domain
+https://commons.wikimedia.org/wiki/File:VerrazanoBridge.jpg
+Game file · photos/wnarrows14.webp
+
+Photograph · c. 1963 · Early stages of bridge construction at the Narrows.
+Verrazano-Narrows Bridge circa 1960.jpg
+Matthew Proujansky
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Verrazano-Narrows_Bridge_circa_1960.jpg
+Game file · photos/wnarrows0.webp
+
+
+11 · A Second World’s Fair · 1964
+─────────────────────────────────
+NYC Parks · Unisphere
+https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/12761
+
+NYC Parks · New York State Pavilion
+https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/12632
+
+Landmarks Preservation Commission · Unisphere report
+https://s-media.nyc.gov/agencies/lpc/lp/1925.pdf
+
+Photograph · 1964 · Visitors gather at the Unisphere during the World’s Fair.
+New York World's Fair August 1964.jpeg
+Anthony Conti, scanned and published by PLCjr
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:New_York_World%27s_Fair_August_1964.jpeg
+Game file · photos/wglobe4.webp
+
+Photograph · 1964–65 · The fairgrounds as seen from an observation tower of the New York State Pavilion.
+Unisphere.jpg
+Max mordecai
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Unisphere.jpg
+Game file · photos/wmoses2.webp
+
+Photograph · 2014 · A closer look at the Unisphere long after the fair closed.
+Unisphere-22972.jpg
+creativemovementglobal (original picture), modification: Mielon
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Unisphere-22972.jpg
+Game file · photos/wglobe7.webp
+
+
+12 · Broome Street · 1969
+─────────────────────────
+Museum of the City of New York · The Cross Manhattan Expressway
+https://www.mcny.org/story/cross-manhattan-expressway
+
+New York City Council · Jane Jacobs
+https://council.nyc.gov/press/2009/07/13/1167/
+
+Robert A. Caro · How Robert Moses Lost His Empire
+https://www.newyorker.com/magazine/1974/08/19/the-power-broker-iv-point-of-no-return
+
+Photograph · c. 1967–72 · Paul Rudolph’s study model of the proposed Lower Manhattan Expressway.
+Lower Manhattan Expressway,Model,wide view.tif
+Paul Rudolph
+Public domain
+https://commons.wikimedia.org/wiki/File:Lower_Manhattan_Expressway,Model,wide_view.tif
+Game file · photos/wlomex2.webp
+
+Photograph · 2011 · The surviving façades at 453–467 Broome Street, between Mercer and Greene Streets.
+453-467 Broome Street.jpg
+Beyond My Ken
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:453-467_Broome_Street.jpg
+Game file · photos/wsoho1.webp
+
+Photograph · 2010 · Cast-iron factory fronts on Grand Street at Crosby Street.
+Cast Iron Grand Crosby jeh crop.jpg
+Jim.henderson, cropped by Beyond My Ken
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Cast_Iron_Grand_Crosby_jeh_crop.jpg
+Game file · photos/wsoho3.webp
+
+
+13 · Brooklyn Heights · 1950
+────────────────────────────
+Brooklyn Waterfront History · An expressway and a promenade
+https://www.bkwaterfronthistory.org/story/an-expressway-and-a-promenade/
+
+NYC Parks · Brooklyn Heights Promenade
+https://nycgovparks.org/about/history/historical-signs/listings?id=136
+
+Photograph · 2024 · The Brooklyn–Queens Expressway and the promenade from Brooklyn Bridge Park.
+2024-06-19 16 31 23 View of Interstate 278 (Brooklyn-Queens Expressway) and the Brooklyn Heights Promenade from Brooklyn Bridge Park in Brooklyn, New York City, New York.jpg
+Famartin
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:2024-06-19_16_31_23_View_of_Interstate_278_(Brooklyn-Queens_Expressway)_and_the_Brooklyn_Heights_Promenade_from_Brooklyn_Bridge_Park_in_Brooklyn,_New_York_City,_New_York.jpg
+Game file · photos/wheights1.webp
+
+Photograph · 2008 · The view toward Lower Manhattan from the Brooklyn Heights Promenade.
+November 2008 033.JPG
+Vb6200
+Public domain
+https://commons.wikimedia.org/wiki/File:November_2008_033.JPG
+Game file · photos/wheights0.webp
+
+
+14 · United Nations · 1952
+──────────────────────────
+United Nations · A Workshop for Peace
+https://www.un.org/en/exhibits/exhibit/un-headquarters-workshop-peace
+
+NYC Municipal Archives · Mayor O’Dwyer records
+https://www.nyc.gov/assets/records/pdf/OM-WOD_REC0014_Finding%20Aid-MASTER.pdf
+
+Robert A. Caro · How Robert Moses Lost His Empire
+https://www.newyorker.com/magazine/1974/08/19/the-power-broker-iv-point-of-no-return
+
+Photograph · 2024 · The United Nations headquarters beside the East River.
+UN HQ NYC.jpg
+LPulecio-WMF
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:UN_HQ_NYC.jpg
+Game file · photos/wun11.webp
+
+Photograph · 2011 · The General Assembly Hall at the United Nations headquarters.
+United Nations General Assembly Hall (3).jpg
+Basil D Soufi
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg
+Game file · photos/wun8.webp
+
+
+15 · Central Park · 1956
+────────────────────────
+Central Park Conservancy · Tarr-Coyne Tots Playground
+https://www.centralparknyc.org/locations/tarr-coyne-tots-playground
+
+New York Preservation Archive Project · Central Park
+https://www.nypap.org/preservation-history/central-park/
+
+Photograph · 2008 · The entrance to Tavern on the Green, on the west side of Central Park.
+Tavern on the Green cloudy jeh.JPG
+Jim.henderson
+Public domain
+https://commons.wikimedia.org/wiki/File:Tavern_on_the_Green_cloudy_jeh.JPG
+Game file · photos/wtavern7.webp
+
+Print · 19th century · The sheepfold that later became Tavern on the Green.
+Sheepfold Tavern on the Green Central Park NY.jpg
+New York Public Library, image 800907
+Public domain
+https://commons.wikimedia.org/wiki/File:Sheepfold_Tavern_on_the_Green_Central_Park_NY.jpg
+Game file · photos/wtavern14.webp
+
+
+16 · Penn Station · 1963
+────────────────────────
+New York Preservation Archive Project · Pennsylvania Station
+https://www.nypap.org/preservation-history/pennsylvania-station/
+
+Museum of the City of New York · Landmarks
+https://www.mcny.org/sites/default/files/LandmarksLessonPlan.pdf
+
+Photograph · 1910s · An aerial view of Pennsylvania Station from the northeast.
+Pennsylvania Station aerial view, 1910s.jpg
+Detroit Publishing Company
+Public domain
+https://commons.wikimedia.org/wiki/File:Pennsylvania_Station_aerial_view,_1910s.jpg
+Game file · photos/wpenn16.webp
+
+Photograph · 1962 · The main concourse, photographed in April 1962 for the Historic American Buildings Survey.
+Main concourse of Pennsylvania Station, New York City on April 24, 1962.jpg
+Cervin Robinson
+Public domain
+https://commons.wikimedia.org/wiki/File:Main_concourse_of_Pennsylvania_Station,_New_York_City_on_April_24,_1962.jpg
+Game file · photos/wpenn5.webp
+
+Photograph · 1966 · Demolition under way at Penn Station.
+Penn Station demolition, June 25, 1966.jpg
+Hikki Nagasaki
+Public domain
+https://commons.wikimedia.org/wiki/File:Penn_Station_demolition,_June_25,_1966.jpg
+Game file · photos/wpenn19.webp
+
+Photograph · 2019 · Madison Square Garden above the tracks of Penn Station.
+Madison Square Garden (MSG) - Full (48124330357).jpg
+Ajay Suresh from New York, NY, USA
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_(MSG)_-_Full_(48124330357).jpg
+Game file · photos/wgarden14.webp
+
+
+17 · Statue of Liberty · 1886
+─────────────────────────────
+National Park Service · Liberty Island cultural landscape
+https://www.nps.gov/articles/000/stli-liberty-island-650003.htm
+
+National Park Service · Statue facts
+https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm
+
+National Park Service · Chronology
+https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm
+
+Photograph · 2008 · The copper figure seen from below on Liberty Island.
+Statue of Liberty frontal 2.jpg
+Daniel Schwen
+Public domain
+https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_frontal_2.jpg
+Game file · photos/wliberty8.webp
+
+Photograph · 1883 · The head of the statue displayed in Paris before its voyage to New York.
+Head of the Statue of Liberty on display in a park in Paris.jpg
+Albert Fernique
+Public domain
+https://commons.wikimedia.org/wiki/File:Head_of_the_Statue_of_Liberty_on_display_in_a_park_in_Paris.jpg
+Game file · photos/wliberty16.webp
+
+Engraving · 1885 · Building the pedestal inside Fort Wood.
+Pedestal for Bartholdi's Statue of Liberty.jpg
+W. P. Snyder, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Pedestal_for_Bartholdi%27s_Statue_of_Liberty.jpg
+Game file · photos/wliberty11.webp
+
+Photograph · 1973 · A Circle Line ferry carrying visitors to the island. Photographed for the federal DOCUMERICA project.
+CIRCLE LINE FERRY CARRIES TOURISTS TO STATUE OF LIBERTY IN UPPER NEW YORK BAY - NARA - 547838.jpg
+Arthur Tress
+Public domain
+https://commons.wikimedia.org/wiki/File:CIRCLE_LINE_FERRY_CARRIES_TOURISTS_TO_STATUE_OF_LIBERTY_IN_UPPER_NEW_YORK_BAY_-_NARA_-_547838.jpg
+Game file · photos/wliberty12.webp
+
+
+18 · Times Square · 1904
+────────────────────────
+Times Square Alliance · History
+https://www.timessquarenyc.org/times-square-alliance/history
+
+Skyscraper Museum · The Times Tower
+https://old.skyscraper.org/EXHIBITIONS/TIMES_SQUARE/nw_times.php
+
+Photograph · 1898 · The southern end of Longacre Square before the arrival of the Times.
+Longacre Square, New York City, 1898.jpg
+Byron Company (New York, N. Y.).
+Public domain
+https://commons.wikimedia.org/wiki/File:Longacre_Square,_New_York_City,_1898.jpg
+Game file · photos/wtimes11.webp
+
+Photograph · 1921 · A crowd gathers at the newspaper office for a boxing result.
+Crowd awaits news of Dempsey - Carpentier.JPG
+Unknown photographer, via Wikimedia Commons
+Public domain
+https://commons.wikimedia.org/wiki/File:Crowd_awaits_news_of_Dempsey_-_Carpentier.JPG
+Game file · photos/wtimes3.webp
+
+Photograph · 1965 · Marquees and billboards on Times Square in February 1965.
+Times Square -- February 1965.jpg
+Jim Evans
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Times_Square_--_February_1965.jpg
+Game file · photos/wtimes19.webp
+
+
+19 · Grand Central · 1913
+─────────────────────────
+Grand Central Terminal · History
+https://grandcentralterminal.com/history/
+
+NYC Landmarks · Pershing Square Viaduct
+https://s-media.nyc.gov/agencies/lpc/lp/1127.pdf
+
+NYC Landmarks · The terminal interior
+https://s-media.nyc.gov/agencies/lpc/lp/1099.pdf
+
+Color print · c. 1902 · The old Grand Central Station before the construction of today’s terminal.
+Grand Central Station, New York c. 1902.jpg
+Unknown photographer, via Wikimedia Commons
+Public domain
+https://commons.wikimedia.org/wiki/File:Grand_Central_Station,_New_York_c._1902.jpg
+Game file · photos/wterminal5.webp
+
+Photograph · 1905–15 · Construction at Grand Central.
+Grand Central construction.jpg
+Detroit Publishing Company, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Grand_Central_construction.jpg
+Game file · photos/wterminal28.webp
+
+Photograph · 2008 · The clock and Glory of Commerce sculpture on the south façade.
+Glory of Commerce Highsmith.jpg
+Carol M. Highsmith
+Public domain
+https://commons.wikimedia.org/wiki/File:Glory_of_Commerce_Highsmith.jpg
+Game file · photos/wterminal29.webp
+
+Photograph · 2024 · The main concourse under its painted ceiling.
+Main Concourse, Grand Central Terminal, August 30, 2024 - 001.jpg
+D. Benjamin Miller
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg
+Game file · photos/wterminal45.webp
+
+
+20 · Empire State Building · 1931
+─────────────────────────────────
+Empire State Building · History
+https://www.esbnyc.com/about/history
+
+Empire State Building · Architecture and design
+https://www.esbnyc.com/about/architecture-design
+
+Photograph · 1901 · The former Waldorf-Astoria Hotel on Fifth Avenue.
+Waldorf Astoria, New York City LCCN2002699564.jpg
+Library of Congress, Prints and Photographs Division
+Public domain
+https://commons.wikimedia.org/wiki/File:Waldorf_Astoria,_New_York_City_LCCN2002699564.jpg
+Game file · photos/wempire13.webp
+
+Photograph · 1930 · A worker on the steel frame of the tower during construction.
+Old timer structural worker2.jpg
+Lewis Hine
+Public domain
+https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg
+Game file · photos/wempire3.webp
+
+Photograph · 2012 · The Empire State Building and the Manhattan skyline.
+Empire State Building (aerial view).jpg
+Sam Valadi
+Public domain
+https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg
+Game file · photos/wempire11.webp
+
+
+21 · Rockefeller Center · 1936
+──────────────────────────────
+NYC Landmarks · The Rainbow Room and the complex
+https://s-media.nyc.gov/agencies/lpc/lp/2505.pdf
+
+Rockefeller Center · The rink
+https://www.rockefellercenter.com/magazine/arts-culture/everything-to-know-about-ice-skating-at-the-rink-at-rockefeller-center/
+
+Photograph · 1933 · Rockefeller Center and the RCA Building seen from Madison Avenue.
+Rockefeller Center, December 1933.jpg
+Samuel Herman Gottscho ; restored by Michel Vuijlsteke
+Public domain
+https://commons.wikimedia.org/wiki/File:Rockefeller_Center,_December_1933.jpg
+Game file · photos/wrock5.webp
+
+Photograph · 2009 · The tower at 30 Rockefeller Plaza.
+GE Building by David Shankbone.JPG
+David Shankbone
+Public domain
+https://commons.wikimedia.org/wiki/File:GE_Building_by_David_Shankbone.JPG
+Game file · photos/wrock2.webp
+
+Photograph · 2025 · The rink and the tree on the lower plaza.
+The Rink at Rockefeller Center.jpg
+DarwinsAmazingWorld
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:The_Rink_at_Rockefeller_Center.jpg
+Game file · photos/wrock23.webp
+
+
+22 · Brooklyn Bridge · 1950
+───────────────────────────
+NYC Transportation · Brooklyn Bridge
+https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml
+
+NYC Transportation · The promenade
+https://www.nyc.gov/html/dot/downloads/pdf/brooklyn-bridge-promenade.pdf
+
+Photograph · c. 1899 · The Brooklyn entrance at the turn of the century.
+Brooklyn Bridge Entrance on Brooklyn side, 1899.jpg
+Strohmeyer & Wyman
+Public domain
+https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Entrance_on_Brooklyn_side,_1899.jpg
+Game file · photos/wbrooklyn34.webp
+
+Photograph · 1938 · Lower Manhattan seen from the Manhattan Bridge, in an early color photograph.
+NYC Manhattan 1938 Franz Grasser.jpg
+Franz Grasser
+Public domain
+https://commons.wikimedia.org/wiki/File:NYC_Manhattan_1938_Franz_Grasser.jpg
+Game file · photos/wbrooklyn31.webp
+
+Photograph · 1982 · Steps up to the promenade, looking toward Manhattan.
+View looking towards Manhattan of steps up to Promenade with Brooklyn Tower in background. Jet Lowe, photographer, 1982 - Brooklyn Bridge, Spanning East River between Park Row, HAER NY,31-NEYO,90-68.tif
+Jet Lowe, Historic American Engineering Record
+Public domain
+https://commons.wikimedia.org/wiki/File:View_looking_towards_Manhattan_of_steps_up_to_Promenade_with_Brooklyn_Tower_in_background._Jet_Lowe,_photographer,_1982_-_Brooklyn_Bridge,_Spanning_East_River_between_Park_Row,_HAER_NY,31-NEYO,90-68.tif
+Game file · photos/wbrooklyn19.webp
+
+
+23 · Coney Island · 1940
+────────────────────────
+NYC Landmarks · Riegelmann Boardwalk
+https://s-media.nyc.gov/agencies/lpc/lp/2583.pdf
+
+NYC Landmarks · Wonder Wheel
+https://s-media.nyc.gov/agencies/lpc/lp/1708.pdf
+
+NYC Parks · Parachute Jump
+https://nycgovparks.org/sub_your_park/historical_signs/hs_historical_sign.php?id=12477
+
+Photograph · c. 1913 · Bathers on Coney Island before the Riegelmann Boardwalk opened.
+Brooklyn Museum - Coney Island Bathers - Irving Underhill.jpg
+Irving Underhill, Brooklyn Museum
+Public domain
+https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Coney_Island_Bathers_-_Irving_Underhill.jpg
+Game file · photos/wconey11.webp
+
+Photograph · 2016 · The beach and amusement parks from Steeplechase Pier.
+Coney Island beach and amusement parks (June 2016).jpg
+MusikAnimal
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Coney_Island_beach_and_amusement_parks_(June_2016).jpg
+Game file · photos/wconey24.webp
+
+Photograph · 2008 · The rim and sliding cars of the Wonder Wheel.
+WonderWheelNewYork.jpg
+DangApricot
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:WonderWheelNewYork.jpg
+Game file · photos/wconey8.webp
+
+
+24 · Shea Stadium · 1964
+────────────────────────
+Society for American Baseball Research · The stadium fight
+https://sabr.org/journal/article/field-of-liens-real-property-development-in-baseball/
+
+Society for American Baseball Research · Shea Stadium
+https://sabr.org/bioproj/park/shea-stadium-new-york/
+
+New York Mets · 1960s timeline
+https://www.mlb.com/mets/history/timeline-1960s
+
+Photograph · 1964 · The original stadium exterior during the World’s Fair.
+Shea Stadium exterior 1964.jpg
+PLCjr, cropped by Delaywaves
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Shea_Stadium_exterior_1964.jpg
+Game file · photos/wshea17.webp
+
+Photograph · 1969 · Shea Stadium in September 1969.
+Shea Stadium 1969.jpeg
+Peter Manzari from Bayside, NYC, USA
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Shea_Stadium_1969.jpeg
+Game file · photos/wshea16.webp
+
+Photograph · 1981 · An aerial view of Shea Stadium and the surrounding transportation network.
+Aerial view Shea Stadium with Manhattan in background 1981.jpg
+GeorgeLouis
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg
+Game file · photos/wshea21.webp
+
+
+25 · High Bridge · 1936
+───────────────────────
+NYC Parks · High Bridge chronology
+https://www.nycgovparks.org/sub_about/parks_divisions/capital/parks/pdf/high_bridge_presentation_boards.pdf
+
+NYC Landmarks · Highbridge Play Center
+https://s-media.nyc.gov/agencies/lpc/lp/2237.pdf
+
+NYC Parks · July 1936 opening
+https://www.nyc.gov/html/records/pdf/govpub/41891936_press_releases.pdf#page=246
+
+Photochrom · c. 1900 · The original masonry crossing seen from the Bronx.
+High Bridge, New York City, 1900.jpg
+Detroit Publishing Co.
+Public domain
+https://commons.wikimedia.org/wiki/File:High_Bridge,_New_York_City,_1900.jpg
+Game file · photos/whighbridge7.webp
+
+Photograph · 2009 · High Bridge and the water tower seen from the Washington Bridge approach.
+Hi Bridge & tower from Wash Br ramp in Bronx jeh.jpg
+Jim.henderson
+Public domain
+https://commons.wikimedia.org/wiki/File:Hi_Bridge_%26_tower_from_Wash_Br_ramp_in_Bronx_jeh.jpg
+Game file · photos/whighbridge2.webp
+
+Print · 1871 · The High Bridge, pumping works and reservoir in a nineteenth-century view.
+High Bridge and high service works & reservoir.jpg
+New York City Parks Department
+Public domain
+https://commons.wikimedia.org/wiki/File:High_Bridge_and_high_service_works_%26_reservoir.jpg
+Game file · photos/whighbridge9.webp
+
+
+26 · Orchard Beach · 1936
+─────────────────────────
+NYC Parks · Pelham Bay Park
+https://nycgovparks.org/parks/pelham-bay-park/highlights/11648
+
+NYC Parks · Beach and promenade
+https://nycgovparks.org/parks/pelhambaypark/facilities/beaches
+
+NYC Parks · Work at Orchard Beach
+https://www.nyc.gov/html/records/pdf/govpub/42041947_press_releases.pdf#page=40
+
+Photograph · 1912 · A family at the Orchard Beach campsite before the reconstruction.
+Campsite, Orchard Beach, The Bronx -- 1912 (51655299760).jpg
+George E. Stonebridge, via Jim Griffin
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Campsite,_Orchard_Beach,_The_Bronx_--_1912_(51655299760).jpg
+Game file · photos/worchard4.webp
+
+Photograph · 2020 · Orchard Beach at Pelham Bay Park in the Bronx.
+Orchard Beach - Pelham Bay Park - The Bronx.jpg
+Bebo2good1
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Orchard_Beach_-_Pelham_Bay_Park_-_The_Bronx.jpg
+Game file · photos/worchard3.webp
+
+Photograph · 2009 · The recreation area on Long Island Sound.
+Orchardbeachny2.jpg
+Gabriel Liendo
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Orchardbeachny2.jpg
+Game file · photos/worchard0.webp
+
+
+27 · Jacob Riis Park · 1937
+───────────────────────────
+National Park Service · Jacob Riis Park
+https://www.nps.gov/places/000/jacob-riis-park.htm
+
+National Register · Historic district
+https://npgallery.nps.gov/GetAsset/11ef6c1e-756e-4814-87e6-9082f66cb9c8
+
+NYC Parks · Marine Parkway Bridge
+https://www.nyc.gov/html/records/pdf/govpub/41901937_press_releases.pdf#page=59
+
+Photograph · 1990 · The central section of the bathhouse from the beach side.
+Elevation view of the south front (beach) center section, with scale (similar to HABS No. NY-6374-29) - Jacob Riis Park, Rockaway Point, Queens County, NY HABS NY-6374-77 (CT).tif
+Jack Boucher, Historic American Buildings Survey, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Elevation_view_of_the_south_front_(beach)_center_section,_with_scale_(similar_to_HABS_No._NY-6374-29)_-_Jacob_Riis_Park,_Rockaway_Point,_Queens_County,_NY_HABS_NY-6374-77_(CT).tif
+Game file · photos/wriis12.webp
+
+Photograph · 2007 · Jacob Riis Park in the Rockaways.
+Jacob Riis Park.jpg
+You may select the license of your choice.
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Jacob_Riis_Park.jpg
+Game file · photos/wriis0.webp
+
+Photograph · 2012 · The Marine Parkway bridge across Rockaway Inlet.
+Marine2 (7448168582).jpg
+Metropolitan Transportation Authority of the State of New York
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Marine2_(7448168582).jpg
+Game file · photos/wriis9.webp
+
+
+28 · Gowanus Parkway · 1941
+───────────────────────────
+New York State DOT · Gowanus Expressway
+https://www.dot.ny.gov/regional-offices/region11/projects/project-repository/gowanus/about.html
+
+NYC Landmarks · Sunset Park South
+https://s-media.nyc.gov/agencies/lpc/lp/2622.pdf#page=21
+
+Brooklyn Community Board 7 · Sunset Park plan
+https://www.nyc.gov/assets/planning/download/pdf/community/197a-plans/bk7_sunset_park_197a.pdf#page=137
+
+Photograph · 2008 · Cyclists on the Gowanus Expressway, looking north during the Five Boro Bike Tour.
+Gowanus5bbtjeh.JPG
+Jim.henderson
+Public domain
+https://commons.wikimedia.org/wiki/File:Gowanus5bbtjeh.JPG
+Game file · photos/wgowanus2.webp
+
+
+29 · Ebbets Field · 1960
+────────────────────────
+Society for American Baseball Research · The stadium fight
+https://sabr.org/journal/article/field-of-liens-real-property-development-in-baseball/
+
+NYC Planning · Ebbets Field Apartments
+https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/960-franklin-ave/07-feis.pdf#page=5
+
+Los Angeles Dodgers · Historic ballparks
+https://www.mlb.com/dodgers/history/ballparks
+
+Photograph · 1913 · Opening day at Ebbets Field in Brooklyn.
+Ebbets1913OpeningDay.jpg
+Unknown photographer, via Wikimedia Commons
+Public domain
+https://commons.wikimedia.org/wiki/File:Ebbets1913OpeningDay.jpg
+Game file · photos/webbets0.webp
+
+Photograph · 1920 · The crowd at Ebbets Field in October 1920.
+Crowd at Ebbets Field.jpg
+Bain News Service, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Crowd_at_Ebbets_Field.jpg
+Game file · photos/webbets5.webp
+
+Photograph · 2008 · The Ebbets Field Apartments on the former ballpark site.
+Ebbets Field Apartments jeh.JPG
+Jim.henderson
+Public domain
+https://commons.wikimedia.org/wiki/File:Ebbets_Field_Apartments_jeh.JPG
+Game file · photos/webbets2.webp
+
+
+30 · Staten Island Greenbelt · 1966
+───────────────────────────────────
+NYC Parks · Paulo’s Peak
+https://nycgovparks.org/park-features/virtual-tours/greenbelt/moses-mountain
+
+NYC Parks · Richmond Parkway
+https://nycgovparks.org/parks/richmond-parkway
+
+NYC Parks · Olmsted Trailway, 1966
+https://www.nyc.gov/html/records/pdf/govpub/42571966_press_releases_part3.pdf#page=24
+
+Photograph · 2015 · The preserved Greenbelt in central Staten Island.
+The Greenbelt, a series of parks and trails in central Staten Island, NY .jpg
+Dorothy Reilly
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:The_Greenbelt,_a_series_of_parks_and_trails_in_central_Staten_Island,_NY_.jpg
+Game file · photos/wgreenbelt1.webp
+
+Photograph · 2025 · A winter trail in the Staten Island Greenbelt.
+Staten Island Greenbelt Trail, NYC, December 2025.jpg
+CastIronSeasoner
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Staten_Island_Greenbelt_Trail,_NYC,_December_2025.jpg
+Game file · photos/wgreenbelt3.webp
+
+
+31 · Ellis Island · 1900
+────────────────────────
+National Park Service · Ellis Island chronology
+https://www.nps.gov/elis/learn/historyculture/ellis-island-chronology.htm
+
+National Park Service · Architecture
+https://www.nps.gov/places/000/ellis-architectural-highlights.htm
+
+National Park Service · Second floor
+https://www.nps.gov/elis/planyourvisit/second-floor.htm
+
+Photograph · c. 1896 · The wooden station at Ellis Island before the fire.
+Ellis Island First Bldg Burnt 15-June-1897.jpg
+Unidentified photographer, via Wikimedia Commons
+Public domain
+https://commons.wikimedia.org/wiki/File:Ellis_Island_First_Bldg_Burnt_15-June-1897.jpg
+Game file · photos/wellis10.webp
+
+Photograph · 1902 · The immigration station two years after the opening of the new building.
+Ellis island 1902.jpg
+Unknown photographer, via Wikimedia Commons
+Public domain
+https://commons.wikimedia.org/wiki/File:Ellis_island_1902.jpg
+Game file · photos/wellis1.webp
+
+Photograph · 1915 · Arriving at Ellis Island.
+Arriving at Ellis Island LCCN2014710704.jpg
+Bain News Service, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Arriving_at_Ellis_Island_LCCN2014710704.jpg
+Game file · photos/wellis24.webp
+
+
+32 · Flatiron Building · 1902
+─────────────────────────────
+NYC Landmarks · Flatiron Building
+https://s-media.nyc.gov/agencies/lpc/lp/0219.pdf
+
+NYC Landmarks · Ladies’ Mile Historic District
+https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=298
+
+Flatiron NoMad · The intersection
+https://flatironnomad.nyc/history/flatiron-districts-iconic-intersection/
+
+Photo series · 1901–02 · The steel frame rises above the intersection in a sequence of construction views.
+Flatiron Building Construction, New York Times - Library of Congress, 1901-1902 crop.JPG
+The New York Times, credited to the Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Flatiron_Building_Construction,_New_York_Times_-_Library_of_Congress,_1901-1902_crop.JPG
+Game file · photos/wflatiron4.webp
+
+Photograph · c. 1903 · The completed Flatiron Building, originally the Fuller Building.
+Flatiron Building NYC c1903.jpg
+Unknown photographer, via Wikimedia Commons
+Public domain
+https://commons.wikimedia.org/wiki/File:Flatiron_Building_NYC_c1903.jpg
+Game file · photos/wflatiron6.webp
+
+
+33 · New York Public Library · 1911
+───────────────────────────────────
+New York Public Library · Visitor Center
+https://visitorcenter.nypl.org/
+
+New York Public Library · Opening day
+https://libguides.nypl.org/sasbhistory/openingday
+
+New York Public Library · Centennial history
+https://www.nypl.org/sites/default/files/NYPL_Side_A_05.12.11.pdf
+
+Photograph · 1908 · The library under construction on Fifth Avenue, before the lions arrived.
+New York Public Library 1908c.jpg
+Detroit Publishing Company, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:New_York_Public_Library_1908c.jpg
+Game file · photos/wnypl3.webp
+
+Photograph · 2014 · A surviving section of the Croton Distributing Reservoir.
+Remnant of Croton Distribution Reservoir.jpg
+z22
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Remnant_of_Croton_Distribution_Reservoir.jpg
+Game file · photos/wnypl7.webp
+
+Photograph · 2006 · A marble lion by Edward Clark Potter at the library entrance.
+Lion sculpture, New York Public Library, New York, NY 07422u original.jpg
+Carol M. Highsmith, Library of Congress. Sculpture by Edward Clark Potter
+Public domain
+https://commons.wikimedia.org/wiki/File:Lion_sculpture,_New_York_Public_Library,_New_York,_NY_07422u_original.jpg
+Game file · photos/wnypl5.webp
+
+
+34 · Chrysler Building · 1930
+─────────────────────────────
+Skyscraper Museum · The Chrysler Building
+https://www.skyscraper.org/tallest-towers/chrysler-building/
+
+Smarthistory · William Van Alen
+https://smarthistory.org/van-alen-the-chrysler-building/
+
+NYC Landmarks · Details of the crown
+https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20200519/405-Lexington-Avenue.pdf
+
+Photograph · 1932 · The Chrysler Building seen from the Empire State Building, with the Queensboro Bridge beyond.
+Chrysler Building Midtown Manhattan New York City 1932.jpg
+Samuel H. Gottscho, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Chrysler_Building_Midtown_Manhattan_New_York_City_1932.jpg
+Game file · photos/wchrysler0.webp
+
+Photograph · 2007 · The steel crown and spire above Lexington Avenue.
+Chrysler Building spire, Manhattan, by Carol Highsmith (LOC highsm.04444).jpg
+Carol M. Highsmith, Library of Congress
+Public domain
+https://commons.wikimedia.org/wiki/File:Chrysler_Building_spire,_Manhattan,_by_Carol_Highsmith_(LOC_highsm.04444).jpg
+Game file · photos/wchrysler7.webp
+
+Photograph · 2013 · One of the stainless-steel eagles at the corner of the tower.
+Chrysler Building eagle.jpg
+Jason Eppink from New York City, USA
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Chrysler_Building_eagle.jpg
+Game file · photos/wchrysler18.webp
+
+
+35 · The Cloisters · 1938
+─────────────────────────
+The Metropolitan Museum of Art · Creating the Cloisters
+https://resources.metmuseum.org/resources/metpublications/pdf/creating_the_cloisters.pdf
+
+NYC Parks · Fort Tryon Park
+https://nycgovparks.org/parks/fort-tryon-park
+
+Photograph · 2012 · The Cloisters from the garden in Fort Tryon Park.
+The Cloisters from Garden.jpg
+Jose olivares
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:The_Cloisters_from_Garden.jpg
+Game file · photos/wcloisters5.webp
+
+Photograph · Modern museum view · The Cuxa Cloister, built around medieval columns and capitals.
+Cuxa Cloister MET DP132224.jpg
+The Metropolitan Museum of Art, New York
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Cuxa_Cloister_MET_DP132224.jpg
+Game file · photos/wcloisters17.webp
+
+Photograph · 2017 · The Met Cloisters above the Hudson River.
+The Met Cloisters.jpg
+Christopher Down
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:The_Met_Cloisters.jpg
+Game file · photos/wcloisters25.webp
+
+
+36 · Radio Row · 1966
+─────────────────────
+9/11 Memorial & Museum · A look back at Radio Row
+https://www.911memorial.org/connect/blog/look-back-manhattans-radio-row
+
+9/11 Memorial & Museum · World Trade Center history
+https://www.911memorial.org/learn/resources/digital-exhibitions/world-trade-center-history/world-peace-through-world-trade
+
+Port Authority · World Trade Center timeline
+https://wtcprod.panynj.gov/en/local/learn-about-wtc/history.html
+
+Photograph · 1936 · Electronics shops on Cortlandt Street in Radio Row.
+Radio Row, Cortlandt Street, Manhattan (NYPL b13668355-482561).jpg
+Berenice Abbott, New York Public Library
+Public domain
+https://commons.wikimedia.org/wiki/File:Radio_Row,_Cortlandt_Street,_Manhattan_(NYPL_b13668355-482561).jpg
+Game file · photos/wtowers8.webp
+
+Photograph · 1968 · Excavation for the original World Trade Center.
+1968 Excavation WORLD TRADE CENTER TWIN TOWERS NYC01.JPG
+AvaBianca
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:1968_Excavation_WORLD_TRADE_CENTER_TWIN_TOWERS_NYC01.JPG
+Game file · photos/wtowers4.webp
+
+Photograph · 1973 · The Twin Towers seen across the Hudson in March, just before the dedication.
+TOWERS OF THE WORLD TRADE CENTER IN LOWER MANHATTAN SEEM TO RISE STRAIGHT OUT OF THIS ILLEGAL NEW JERSEY DUMPING... - NARA - 549777 (cropped).jpg
+Gary Miller, National Archives. Cropped version via Wikimedia Commons
+Public domain
+https://commons.wikimedia.org/wiki/File:TOWERS_OF_THE_WORLD_TRADE_CENTER_IN_LOWER_MANHATTAN_SEEM_TO_RISE_STRAIGHT_OUT_OF_THIS_ILLEGAL_NEW_JERSEY_DUMPING..._-_NARA_-_549777_(cropped).jpg
+Game file · photos/wtowers26.webp
